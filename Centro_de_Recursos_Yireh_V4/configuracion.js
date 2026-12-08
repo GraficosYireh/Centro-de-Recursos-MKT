@@ -36,9 +36,9 @@ const CONFIG = {
     {empresa:'Hotel Castillo del Rey',colores:['#ae1917','#fcc414']}
   ],
   formatos: [
+    {nombre:'Formato Requisición MKT 2027',descripcion:'Plantilla para solicitudes internas.',extension:'XLSX',categoria:'Documentos',archivo:'recursos/formatos/REQUISICION_MARKETING_MOD2026_V3_1.xlsx'},
     {nombre:'Hoja Membretada',descripcion:'Formato de documento para agregar la hoja membretada en Word.',extension:'DOCX',categoria:'Documentos',archivo:'recursos/formatos/membrete-formato-de-hoja.docx'},
     {nombre:'Presentación institucional',descripcion:'Diapositivas oficiales. Archivo pendiente de incorporar.',extension:'PPTX',categoria:'Presentaciones',archivo:''},
-    {nombre:'Formato de solicitud',descripcion:'Plantilla para solicitudes internas. Archivo pendiente de incorporar.',extension:'DOCX',categoria:'Documentos',archivo:''},
     {nombre:'Portada Plan Emergente',descripcion:'Paquete de portadas y contraportadas para Farmacias Yireh y CEDISMED.',extension:'ZIP',categoria:'Documentos',archivo:'recursos/formatos/portadas-plan-emergente.zip'},
     {nombre:'Bitácora de Material de Entrega',descripcion:'Registro de entrega de materiales. PDF pendiente de incorporar.',extension:'PDF',categoria:'Documentos',archivo:''},
     {nombre:'Bitácora de Envíos',descripcion:'Registro de envíos. PDF pendiente de incorporar.',extension:'PDF',categoria:'Documentos',archivo:''}
