@@ -44,7 +44,7 @@ const CONFIG = {
     {nombre:'Bitácora de Envíos',descripcion:'Registro de envíos. PDF pendiente de incorporar.',extension:'PDF',categoria:'Documentos',archivo:''}
   ],
   tutoriales: [
-    {grupo:'Tipografía',guia:'tutoriales.html#instalar-tipografias',titulo:'Cómo instalar las fuentes corporativas',descripcion:'Descarga e instala las familias tipográficas según cada empresa.',categoria:'TIPOGRAFÍA',duracion:'Guía disponible',etiqueta:'Aa',video:'https://www.youtube.com/embed/dM2FvFpJd9I'},
+    {grupo:'Tipografía',guia:'tutoriales.html#instalar-tipografias',titulo:'Cómo instalar las fuentes corporativas',descripcion:'Descarga e instala las familias tipográficas según cada empresa.',categoria:'TIPOGRAFÍA',duracion:'Guía disponible',etiqueta:'Aa',video:'https://www.youtube.com/embed/dM2FvFpJd9I?si=0HaOilREbE9K6d0Z'},
     {grupo:'Archivos',guia:'tutoriales.html#extraer-archivos',titulo:'Cómo extraer un archivo ZIP o RAR',descripcion:'Extrae paquetes descargados en Windows o macOS.',categoria:'ARCHIVOS',duracion:'Guía disponible',etiqueta:'ZIP',video:''},
     {grupo:'Identidad',guia:'tutoriales.html#usar-logotipos',titulo:'Cómo descargar y utilizar los logotipos',descripcion:'Selecciona la empresa, descarga el paquete ZIP y utiliza los archivos oficiales.',categoria:'IDENTIDAD',duracion:'Guía disponible',etiqueta:'LOGO',video:''},
     {grupo:'Documentos',guia:'tutoriales.html#membrete-word',titulo:'Cómo agregar un membrete a Word',descripcion:'Utiliza el archivo DOCX institucional para generar documentos.',categoria:'DOCUMENTOS',duracion:'Guía disponible',etiqueta:'DOC',video:''},
