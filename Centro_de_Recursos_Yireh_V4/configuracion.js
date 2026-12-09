@@ -26,7 +26,7 @@ const CONFIG = {
     {empresa:'Farmacias Yireh',nombre:'Montserrat',familia:'Montserrat',url:'https://fonts.google.com/specimen/Montserrat',tono:'#ffe006'},
     {empresa:'Laboratorios Yireh',nombre:'Quicksand',familia:'Quicksand',url:'https://fonts.google.com/specimen/Quicksand',tono:'#0770b6'},
     {empresa:'CEDISMED',nombre:'Raleway',familia:'Raleway',url:'https://fonts.google.com/specimen/Raleway',tono:'#19a538'},
-    {empresa:'Hotel Castillo del Rey',nombre:'MADE Tommy',familia:'Arial',url:'https://pixelsurplus.com/products/made-tommy',tono:'#ae1917',nota:'No está en Google Fonts. Requiere licencia comercial; vista previa aproximada.'}
+    {empresa:'Hotel Castillo del Rey',nombre:'MADE Tommy',familia:'Arial',url:'https://www.dafont.com/es/made-tommy.font',tono:'#ae1917'}
   ],
   paletas: [
     {empresa:'Corporativo Yireh',colores:['#76b12b','#2b3486','#ae1917']},
