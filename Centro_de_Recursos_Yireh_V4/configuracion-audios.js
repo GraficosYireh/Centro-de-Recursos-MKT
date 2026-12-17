@@ -15,5 +15,8 @@
  * Cuando no hay archivos registrados, se muestra un estado vacío.
  */
 window.AUDIOS_FARMACIAS = [
-  // Agrega aquí tus audios oficiales.
+  titulo: 'General Farmacias',
+  descripcion: 'Texto de prueba, solicitar después a Majo',
+  destinatario: 'Personal de Farmacias Yireh',
+  archivo: 'recursos/audios/General (V-1).mp3.mpeg'
 ];
