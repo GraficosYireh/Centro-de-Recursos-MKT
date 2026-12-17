@@ -9,7 +9,7 @@
  *   destinatario: 'Personal de sucursales',
  *   archivo: 'recursos/audios/bienvenida.mp3'
  * },
-
+*/
 
 window.AUDIOS_FARMACIAS = [
   {
