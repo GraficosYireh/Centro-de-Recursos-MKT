@@ -18,5 +18,5 @@ window.AUDIOS_FARMACIAS = [
   titulo: 'General Farmacias',
   descripcion: 'Texto de prueba, solicitar después a Majo',
   destinatario: 'Personal de Farmacias Yireh',
-  archivo: 'recursos/audios/General (V-1).mp3.mpeg'
+  archivo: 'recursos/audios/General (V-1).mpeg'
 ];
