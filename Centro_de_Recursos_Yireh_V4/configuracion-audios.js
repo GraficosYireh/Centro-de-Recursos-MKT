@@ -13,10 +13,9 @@
 
 window.AUDIOS_FARMACIAS = [
   {
-    titulo: 'General Farmacias',
+    titulo: 'Spot General Farmacias',
     descripcion: 'Texto de prueba, solicitar después a Majo',
-    destinatario: 'Personal de Farmacias Yireh',
+    destinatario: 'Todas las sucursales de Farmacias Yireh',
     archivo: 'recursos/audios/General(V-1).mp3'
   }
 ];
-
